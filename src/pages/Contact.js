@@ -2,7 +2,7 @@ import "../styles/Contact.css";
 
 function Contact() {
 
-  const phone = "919876543210"; // 🔁 Replace with your number
+  const phone = "919074450935"; // 🔁 Replace with your number
 
   const openWhatsApp = () => {
     const message = "Hi INVICTO, I would like to get in touch regarding your services.";

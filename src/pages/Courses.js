@@ -3,7 +3,7 @@ import "../styles/Courses.css";
 function Courses() {
 
   // Your WhatsApp number (change this)
-  const phone = "919876543210";
+  const phone = "919074450935";
 
   // Function to open WhatsApp
   const openWhatsApp = (course) => {

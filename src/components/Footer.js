@@ -47,7 +47,7 @@ function Footer() {
           <h3>Contact</h3>
 
           <p>Email: info@invicto.com</p>
-          <p>Phone: +91 XXXXX XXXXX</p>
+          <p>Phone: +91 90744 50935</p>
           <p>Location: India</p>
 
           <div className="social-icons">
