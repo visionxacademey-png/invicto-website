@@ -13,8 +13,8 @@ function Footer() {
           <h2 className="footer-logo">INVICTO</h2>
 
           <p>
-            INVICTO is a software and cybersecurity company providing 
-            innovative digital solutions, professional training programs, 
+            INVICTO is a software and cybersecurity company providing
+            innovative digital solutions, professional training programs,
             and internship opportunities for future developers.
           </p>
         </div>
@@ -46,9 +46,10 @@ function Footer() {
         <div className="footer-section">
           <h3>Contact</h3>
 
-          <p>Email: info@invicto.com</p>
+          <p>Email: invictohr@gmail.com</p>
           <p>Phone: +91 90744 50935</p>
-          <p>Location: India</p>
+          <p>Neeloth Plaza, Wayanad Rd, East Nadakkave, Kozhikode, Kerala 673001
+          </p>
 
           <div className="social-icons">
             <FaFacebook />

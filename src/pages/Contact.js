@@ -20,7 +20,7 @@ function Contact() {
         <h1>Contact <span>INVICTO</span></h1>
 
         <p>
-          Have a project or want to join our programs? 
+          Have a project or want to join our programs?
           Reach out to us — we’d love to hear from you.
         </p>
 
@@ -34,12 +34,13 @@ function Contact() {
 
           <h2>Get in Touch</h2>
 
-          <p>Email: info@invicto.com</p>
-          <p>Phone: +91 XXXXX XXXXX</p>
-          <p>Location: India</p>
+          <p>Email: invictohr@gmail.com</p>
+          <p>Phone: +91 90744 50935</p>
+          <p>Neeloth Plaza, Wayanad Rd, East Nadakkave, Kozhikode, Kerala 673001
+          </p>
 
           <p className="contact-desc">
-            We provide software solutions, cybersecurity services, 
+            We provide software solutions, cybersecurity services,
             and training programs. Feel free to contact us anytime.
           </p>
 
