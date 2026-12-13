@@ -1,0 +1,309 @@
+@import "tailwindcss";
+
+:root {
+  --invicto-navy: #07163d;
+  --invicto-indigo: #3b49df;
+  --invicto-violet: #6d28d9;
+  --invicto-ink: #0f172a;
+  --invicto-muted: #475569;
+  --invicto-surface: #eef2fc;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  background-color: #f4f6fc;
+  color: var(--invicto-ink);
+  font-family: "Plus Jakarta Sans", "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Signature enterprise surfaces matching the reference layout */
+.bg-lavender-ambient {
+  background: linear-gradient(180deg, #eff3fd 0%, #f4effc 48%, #ebf1fc 100%);
+}
+
+.bg-spotlight-navy {
+  background:
+    radial-gradient(ellipse 55% 80% at 88% 55%, rgba(109, 40, 217, 0.34), transparent 65%),
+    radial-gradient(ellipse 65% 85% at 15% 25%, rgba(37, 99, 235, 0.32), transparent 62%),
+    linear-gradient(112deg, #0b1c5c 0%, #071952 46%, #08123b 76%, #180d3d 100%);
+}
+
+.bg-hero-obsidian {
+  background-color: #05060c;
+  background-image:
+    radial-gradient(ellipse 75% 85% at 78% 78%, rgba(99, 102, 241, 0.45), transparent 62%),
+    radial-gradient(ellipse 55% 65% at 88% 35%, rgba(139, 92, 246, 0.35), transparent 58%),
+    linear-gradient(132deg, rgba(15, 23, 42, 0) 35%, rgba(79, 70, 229, 0.32) 60%, rgba(124, 58, 237, 0.55) 78%, rgba(56, 189, 248, 0.25) 100%);
+}
+
+.bg-case-slate {
+  background: linear-gradient(135deg, #c2ccd7 0%, #d5dde6 52%, #e6ecf2 100%);
+}
+
+.bg-newsletter-gradient {
+  background: linear-gradient(90deg, #e7d9fb 0%, #dfe7fd 52%, #eef2fd 100%);
+}
+
+.bg-footer-ice {
+  background: linear-gradient(180deg, #f0f4fd 0%, #dde8fb 100%);
+}
+
+/* Sharp enterprise CTA button styles */
+.btn-enterprise-dark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid #1e293b;
+  color: #0f172a;
+  background: transparent;
+  padding: 0.55rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-radius: 3px;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-enterprise-dark:hover {
+  background: #0f172a;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px -6px rgba(15, 23, 42, 0.3);
+}
+
+.btn-enterprise-light {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.04);
+  padding: 0.55rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-radius: 3px;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-enterprise-light:hover {
+  background: #ffffff;
+  color: #07163d;
+  border-color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.hero-beams-layer {
+  background-image:
+    repeating-linear-gradient(
+      132deg,
+      rgba(99, 102, 241, 0) 0px,
+      rgba(99, 102, 241, 0) 26px,
+      rgba(129, 140, 248, 0.14) 27px,
+      rgba(139, 92, 246, 0.22) 34px,
+      rgba(99, 102, 241, 0) 42px
+    );
+  mask-image: radial-gradient(ellipse 85% 90% at 80% 70%, black 20%, transparent 78%);
+}
+
+/* =========================================================
+   Variety Scroll-Reveal & Micro-Animation System
+   ========================================================= */
+
+.reveal-base {
+  transition-property: opacity, transform, filter, clip-path;
+  transition-duration: 720ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+/* Variant 1: Fade Up + Subtle De-blur */
+.reveal-base[data-reveal="fade-up"][data-visible="false"] {
+  opacity: 0;
+  transform: translateY(24px);
+  filter: blur(4px);
+}
+
+/* Variant 2: Slide Left */
+.reveal-base[data-reveal="slide-left"][data-visible="false"] {
+  opacity: 0;
+  transform: translateX(-32px);
+}
+
+/* Variant 3: Slide Right */
+.reveal-base[data-reveal="slide-right"][data-visible="false"] {
+  opacity: 0;
+  transform: translateX(32px);
+}
+
+/* Variant 4: Zoom In */
+.reveal-base[data-reveal="zoom-in"][data-visible="false"] {
+  opacity: 0;
+  transform: scale(0.94);
+}
+
+/* Variant 5: 3D Flip Up */
+.reveal-base[data-reveal="flip-up"][data-visible="false"] {
+  opacity: 0;
+  transform: perspective(900px) rotateX(10deg) translateY(20px);
+  transform-origin: bottom center;
+}
+
+/* Variant 6: Editorial Clip Mask Reveal */
+.reveal-base[data-reveal="clip-reveal"][data-visible="false"] {
+  opacity: 0;
+  transform: translateY(16px);
+  clip-path: inset(0 0 100% 0);
+}
+
+.reveal-base[data-visible="true"] {
+  opacity: 1;
+  transform: none;
+  filter: blur(0);
+  clip-path: inset(0 0 0 0);
+}
+
+/* Keyframe Animations for Ambient Motion & Tab/Slide Transitions */
+@keyframes navEnter {
+  from {
+    opacity: 0;
+    transform: translateY(-14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes dropdownEnter {
+  from {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes slideTextIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+    filter: blur(3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+@keyframes slideMediaIn {
+  from {
+    opacity: 0;
+    transform: translateX(22px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes beamDrift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.78;
+  }
+  50% {
+    transform: translate3d(-16px, 10px, 0) scale(1.04);
+    opacity: 0.96;
+  }
+}
+
+@keyframes gradientPulse {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-nav-enter {
+  animation: navEnter 550ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-dropdown-enter {
+  animation: dropdownEnter 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-slide-text {
+  animation: slideTextIn 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-slide-text-delay {
+  animation: slideTextIn 580ms cubic-bezier(0.22, 1, 0.36, 1) 90ms both;
+}
+
+.animate-slide-cta {
+  animation: slideTextIn 620ms cubic-bezier(0.22, 1, 0.36, 1) 170ms both;
+}
+
+.animate-slide-media {
+  animation: slideMediaIn 580ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+.animate-beam-drift {
+  animation: beamDrift 9s ease-in-out infinite;
+}
+
+.animate-gradient-text {
+  background-size: 200% auto;
+  animation: gradientPulse 5s ease infinite;
+}
+
+.card-interactive {
+  transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 280ms ease, border-color 280ms ease;
+}
+
+.card-interactive:hover {
+  transform: translateY(-4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-base,
+  .animate-nav-enter,
+  .animate-dropdown-enter,
+  .animate-slide-text,
+  .animate-slide-text-delay,
+  .animate-slide-cta,
+  .animate-slide-media,
+  .animate-float-slow,
+  .animate-beam-drift,
+  .animate-gradient-text {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+    clip-path: none !important;
+  }
+}
